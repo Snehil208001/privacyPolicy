@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRide - Smart Ride-Booking Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800">TRide</div>
+            <div class="space-x-6">
+                <a href="#features" class="hover:text-blue-600 transition">Features</a>
+                <a href="#privacy" class="hover:text-blue-600 transition">Privacy Policy</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient text-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl font-extrabold mb-6">Your Reliable Ride, Just a Tap Away.</h1>
+            <p class="text-xl mb-10 opacity-90">Experience seamless travel with TRide. Fast, safe, and efficient ride-booking powered by INVYU technology solutions.</p>
+            <div class="flex justify-center">
+                <a href="#" class="bg-black hover:bg-gray-800 text-white px-8 py-3 rounded-lg flex items-center border border-gray-600 transition">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" class="h-10">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">📍</div>
+                <h3 class="text-xl font-bold mb-2">Precise Tracking</h3>
+                <p class="text-gray-600">Real-time GPS tracking to set pickup points and monitor your journey accurately.</p>
+            </div>
+            <div>
+                <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">⚡</div>
+                <h3 class="text-xl font-bold mb-2">Fast Booking</h3>
+                <p class="text-gray-600">Connect with drivers in your vicinity instantly for minimal wait times.</p>
+            </div>
+            <div>
+                <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">🛡️</div>
+                <h3 class="text-xl font-bold mb-2">Secure & Reliable</h3>
+                <p class="text-gray-600">Powered by secure Firebase authentication and Google Maps encryption.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Section (MANDATORY FOR PLAY STORE) -->
+    <section id="privacy" class="py-20 bg-white border-t px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8 text-center">Privacy Policy</h2>
+            <div class="prose prose-blue max-w-none text-gray-700 space-y-4">
+                <p><strong>Last Updated:</strong> December 2023</p>
+                <p>This Privacy Policy describes how <strong>TRide</strong> (developed by <strong>INVYU technology solutions Pvt.Ltd.</strong>) collects, uses, and discloses your information when you use our mobile application. By using the App, you consent to the data practices described in this policy.</p>
+                
+                <h3 class="text-xl font-semibold mt-6">1. Information We Collect</h3>
+                <ul class="list-disc ml-6">
+                    <li><strong>Location Data:</strong> Precise and background location to facilitate ride bookings and track progress.</li>
+                    <li><strong>Personal Information:</strong> Name, email address, profile picture (via Firebase), and phone number.</li>
+                    <li><strong>Device Information:</strong> Device model, OS (Android), IP address, and unique identifiers.</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold mt-6">2. How We Use Your Information</h3>
+                <p>We use your data for ride facilitation, real-time navigation via Google Maps SDK, and communication regarding booking updates via Firebase Cloud Messaging.</p>
+
+                <h3 class="text-xl font-semibold mt-6">3. Third-Party Services</h3>
+                <p>We utilize the following third-party SDKs:</p>
+                <ul class="list-disc ml-6">
+                    <li>Google Maps SDK (Mapping & Routing)</li>
+                    <li>Firebase (Auth, Analytics, Firestore, Messaging)</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold mt-6">4. Data Deletion</h3>
+                <p>You have the right to request the deletion of your account and associated data. To do so, please contact us at <strong>invyuinwork@gmail.com</strong>.</p>
+                
+                <p class="mt-4 italic text-sm text-gray-500">Note: This App does not address anyone under the age of 13.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+            <p class="text-gray-600 mb-8">Have questions or suggestions about TRide?</p>
+            <div class="bg-white p-8 rounded-xl shadow-sm border inline-block">
+                <p class="text-lg font-semibold">INVYU technology solutions Pvt.Ltd.</p>
+                <a href="mailto:invyuinwork@gmail.com" class="text-blue-600 hover:underline">invyuinwork@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-gray-500 text-sm border-t">
+        <p>&copy; 2026 INVYU technology solutions Pvt.Ltd. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
